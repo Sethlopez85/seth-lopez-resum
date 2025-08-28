@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seth Lopez - Resume</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            line-height: 1.6;
+            color: #333;
+            background: white;
+            font-size: 11px;
+        }
+        
+        .resume {
+            max-width: 8.5in;
+            margin: 0 auto;
+            padding: 0.75in;
+            background: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #2c5aa0;
+        }
+        
+        .header h1 {
+            font-size: 28px;
+            color: #2c5aa0;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+        
+        .contact-info {
+            font-size: 12px;
+            color: #555;
+            margin-bottom: 5px;
+        }
+        
+        .section {
+            margin-bottom: 25px;
+        }
+        
+        .section-title {
+            font-size: 16px;
+            font-weight: bold;
+            color: #2c5aa0;
+            margin-bottom: 15px;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 5px;
+        }
+        
+        .summary {
+            text-align: justify;
+            line-height: 1.7;
+            margin-bottom: 20px;
+        }
+        
+        .skills-grid {
+            margin-bottom: 20px;
+        }
+        
+        .skill-item {
+            margin-bottom: 8px;
+            line-height: 1.5;
+        }
+        
+        .skill-category {
+            font-weight: bold;
+            color: #2c5aa0;
+            display: inline;
+        }
+        
+        .job {
+            margin-bottom: 20px;
+            page-break-inside: avoid;
+        }
+        
+        .job-header {
+            margin-bottom: 8px;
+        }
+        
+        .job-title {
+            font-weight: bold;
+            color: #2c5aa0;
+            font-size: 13px;
+        }
+        
+        .company-info {
+            color: #666;
+            font-style: italic;
+            margin-top: 2px;
+        }
+        
+        .job-duties {
+            list-style: none;
+            margin-top: 10px;
+        }
+        
+        .job-duties li {
+            margin-bottom: 6px;
+            padding-left: 15px;
+            position: relative;
+            line-height: 1.5;
+        }
+        
+        .job-duties li::before {
+            content: "•";
+            color: #2c5aa0;
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+        }
+        
+        .education-item {
+            margin-bottom: 15px;
+        }
+        
+        .degree {
+            font-weight: bold;
+            color: #2c5aa0;
+        }
+        
+        .school-info {
+            color: #666;
+            margin-top: 2px;
+        }
+        
+        .continuing-ed {
+            margin-top: 10px;
+        }
+        
+        .continuing-ed ul {
+            list-style: none;
+            margin-top: 5px;
+        }
+        
+        .continuing-ed li {
+            margin-bottom: 3px;
+            padding-left: 15px;
+            position: relative;
+        }
+        
+        .continuing-ed li::before {
+            content: "•";
+            color: #2c5aa0;
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+        }
+        
+        @media print {
+            body {
+                -webkit-print-color-adjust: exact;
+                color-adjust: exact;
+            }
+            
+            .resume {
+                box-shadow: none;
+                padding: 0.5in;
+            }
+            
+            .section {
+                page-break-inside: avoid;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .resume {
+                padding: 20px;
+            }
+            
+            .header h1 {
+                font-size: 24px;
+            }
+            
+            .section-title {
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="resume">
+        <div class="header">
+            <h1>Seth Lopez</h1>
+            <div class="contact-info">(442) 394-4791 • seth5lopez@outlook.com</div>
+            <div class="contact-info">LinkedIn: linkedin.com/in/seth-lopez-vettech-handyman</div>
+            <div class="contact-info">Palm Springs, CA</div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">Professional Summary</h2>
+            <div class="summary">
+                Dynamic professional with over 20 years of hands-on experience in veterinary medicine and 6+ years in construction and project management. Advanced from Veterinary Technician to Supervisor, excelling in animal care, regulatory compliance, and team leadership while ensuring exceptional client satisfaction. Founded and grew a successful handyman business, honing skills in repairs, renovations, and customer service. Blend technical expertise, problem-solving acumen, and adaptability to drive efficiency and excellence in fast-paced environments. Committed to delivering top-tier results in multidisciplinary roles.
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2 class="section-title">Key Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <span class="skill-category">Veterinary Expertise:</span> Vital signs monitoring, medication administration, ICU/emergency response, treatment planning, regulatory compliance (OSHA, DEA)
+                </div>
+                <div class="skill-item">
+                    <span class="skill-category">Technical & Trade Skills:</span> Electrical installation/repair, plumbing, painting, fixture installation (ceiling fans, lights, chandeliers), kitchen/bathroom remodeling
+                </div>
+                <div class="skill-item">
+                    <span class="skill-category">Leadership & Management:</span> Team supervision, project management, quality assurance, customer loyalty strategies, preventive maintenance
+                </div>
+                <div class="skill-item">
+                    <span class="skill-category">Soft Skills:</span> Strong communication, adaptability, attention to detail, problem-solving, multitasking in high-pressure settings
+                </div>
+                <div class="skill-item">
+                    <span class="skill-category">Certifications:</span> Continuing Education in Veterinary Conferences (Western 2000, DVM360 2017/2018)
+                </div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2 class="section-title">Professional Experience</h2>
+            
+            <div class="job">
+                <div class="job-header">
+                    <div class="job-title">Owner & Operator</div>
+                    <div class="company-info">Nailed It! Handyman & Paint Service | Palm Springs, CA | January 2021 – Present</div>
+                </div>
+                <ul class="job-duties">
+                    <li>Founded and scaled a thriving handyman business, managing all operations from client acquisition to project completion, resulting in consistent positive reviews and repeat business.</li>
+                    <li>Implemented quality assurance protocols and customer feedback strategies, boosting satisfaction ratings and fostering long-term client loyalty.</li>
+                    <li>Executed diverse renovation projects, including kitchen and bathroom remodels, electrical fixture installations (ceiling fans, recessed lighting, chandeliers), and basic plumbing repairs.</li>
+                    <li>Prioritized safety and efficiency, completing jobs on time and under budget while adapting to client needs in dynamic environments.</li>
+                </ul>
+            </div>
+            
+            <div class="job">
+                <div class="job-header">
+                    <div class="job-title">Handyman</div>
+                    <div class="company-info">Coda Construction | Palm Springs, CA | April 2019 – January 2021</div>
+                </div>
+                <ul class="job-duties">
+                    <li>Performed comprehensive maintenance and repairs, including electrical outlet servicing, plumbing tasks, painting, and fixture installations, ensuring tenant needs were met promptly.</li>
+                    <li>Collaborated on large-scale renovation projects, contributing to timely completions and enhanced property values through meticulous attention to detail.</li>
+                    <li>Interacted directly with clients and tenants to assess requirements, resolve issues, and fulfill additional responsibilities, improving overall service delivery.</li>
+                </ul>
+            </div>
+            
+            <div class="job">
+                <div class="job-header">
+                    <div class="job-title">Senior Veterinary Technician</div>
+                    <div class="company-info">Paws and Claws Urgent Care | Palm Springs, CA | July 2017 – April 2019</div>
+                </div>
+                <ul class="job-duties">
+                    <li>Collaborated with veterinarians to develop and implement customized treatment plans, optimizing patient outcomes in urgent care settings.</li>
+                    <li>Managed multitasking in fast-paced clinics, prioritizing workloads to maintain a positive atmosphere and efficient operations.</li>
+                    <li>Monitored vital signs, administered medications, and responded to emergencies, ensuring high standards of animal welfare.</li>
+                </ul>
+            </div>
+            
+            <div class="job">
+                <div class="job-header">
+                    <div class="job-title">Veterinary Technician Supervisor</div>
+                    <div class="company-info">VCA Valley Animal Medical Center | Indio, CA | January 2010 – June 2018</div>
+                </div>
+                <ul class="job-duties">
+                    <li>Led a team of veterinary technicians, providing direct supervision, training, and performance evaluations to ensure adherence to protocols and policies.</li>
+                    <li>Ensured full compliance with federal and state regulations (OSHA, DEA), conducting audits and reporting issues to management for swift resolution.</li>
+                    <li>Partnered with veterinarians on individualized treatment plans, enhancing patient care through coordinated efforts and regulatory oversight.</li>
+                </ul>
+            </div>
+            
+            <div class="job">
+                <div class="job-header">
+                    <div class="job-title">Veterinary Technician</div>
+                    <div class="company-info">Desert Dunes Animal Hospital | Palm Desert, CA | May 2003 – December 2009</div>
+                </div>
+                <ul class="job-duties">
+                    <li>Conducted routine health assessments, administered medications, and monitored vital signs (heart rate, temperature, respiration) during surgeries and treatments.</li>
+                    <li>Provided ICU care, recognizing and responding to emergencies to stabilize patients and support veterinary teams.</li>
+                    <li>Maintained accurate records and contributed to clinic efficiency through preventive care and equipment maintenance.</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2 class="section-title">Education</h2>
+            <div class="education-item">
+                <div class="degree">Associate of Science Degree</div>
+                <div class="school-info">Penn Foster College | Studied 2017 (Focus: Veterinary Technology)</div>
+            </div>
+            
+            <div class="continuing-ed">
+                <div class="degree">Continuing Education</div>
+                <ul>
+                    <li>Western Veterinary Conference (CE Credits) | 2000</li>
+                    <li>DVM360 Veterinary Conference (CE Credits) | 2017 & 2018</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Add print functionality
+        function printResume() {
+            window.print();
+        }
+        
+        // Keyboard shortcut for printing
+        document.addEventListener('keydown', function(e) {
+            if ((e.ctrlKey || e.metaKey) && e.key === 'p') {
+                e.preventDefault();
+                printResume();
+            }
+        });
+    </script>
+</body>
+</html>
